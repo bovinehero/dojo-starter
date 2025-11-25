@@ -1,0 +1,34 @@
+# High-level metadata for this dojo session
+
+id: "COURSE-101"
+title: "Example Security Dojo Session"
+course: "Example Course"
+module: "Example Module / Week X"
+level: "Year 2 Undergraduate"
+duration_minutes: 90
+format: "Lecture + Live Demo + Lab"
+tags:
+  - example
+  - security
+  - dojo
+
+learning_outcomes:
+  - "Example learning outcome 1."
+  - "Example learning outcome 2."
+  - "Example learning outcome 3."
+
+prerequisites:
+  knowledge:
+    - "Example prerequisite knowledge 1"
+    - "Example prerequisite knowledge 2"
+  tools:
+    - "Modern web browser"
+    - "Terminal or command prompt"
+
+assessment:
+  type: "formative"   # formative | summative | none
+  artefacts:
+    - "Completed lab sheet"
+    - "Screenshot or evidence of completion"
+
+version: 1

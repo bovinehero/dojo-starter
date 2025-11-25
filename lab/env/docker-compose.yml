@@ -1,0 +1,7 @@
+version: "3.9"
+services:
+  example-service:
+    image: alpine:latest
+    command: [ "sh", "-c", "echo 'Replace this with your real lab service'" ]
+    ports:
+      - "8080:8080"
